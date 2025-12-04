@@ -1036,15 +1036,10 @@ background: var(--Grayscale-100, #F7F8FA);
   will-change: opacity, transform;
 }
 
-/* Конечное состояние: элемент полностью виден и на своем месте */
 .fade-in-section.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
 
-/* Можно добавить задержку для дочерних элементов, 
-   если хочется, чтобы контент внутри секции появлялся каскадом.
-   Например, для карточек:
-*/
 .fade-in-section.is-visible .card:nth-child(1) { transition-delay: 0.1s; } 
 .fade-in-section.is-visible .card:nth-child(2) { transition-delay: 0.2s; } 
